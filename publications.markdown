@@ -3,7 +3,7 @@ layout: page
 title: Publications
 permalink: /publications/
 ---
-Liu C, Hu X, Kvale K, Mu L (2026). Monitoring must be the backbone of any global plastics treaty. Correspondence in Nature 654, 290. [https://doi.org/10.1038/d41586-026-01775-3](https://doi.org/10.1038/d41586-026-01775-3).
+Liu C, Hu X, Kvale K, Mu L (2026). Global plastics treaty must be built on a foundation of monitoring. Correspondence in Nature 654, 290. [https://doi.org/10.1038/d41586-026-01775-3](https://rdcu.be/fl0U6).
 
 Thompson R, Courtene-Jones W, Lusher A, Filella M, De Falco F, Kvale K, Hernandez M I, Mihai F-C (2026). Policy Brief: Monitoring Plastic Pollution in the Context of the Global Plastics Treaty. Scientists’ Coalition for an Effective Plastics Treaty, [https://doi.org/10.5281/zenodo.19879983](https://doi.org/10.5281/zenodo.19879983).
 
