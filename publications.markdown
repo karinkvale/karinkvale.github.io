@@ -3,6 +3,8 @@ layout: page
 title: Publications
 permalink: /publications/
 ---
+Kvale K, Frenger I, Getzlaff J, Koeve W, Kriest I, Landolfi A, and Oschlies A (preprint). The open uncertainty window in ocean biogeochemical responses to fossil carbon emissions. EGUsphere. [https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3481/](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3481/)
+
 Liu C, Hu X, Kvale K, Mu L (2026). Global plastics treaty must be built on a foundation of monitoring. Correspondence in Nature 654, 290. [https://doi.org/10.1038/d41586-026-01775-3](https://rdcu.be/fl0U6).
 
 Thompson R, Courtene-Jones W, Lusher A, Filella M, De Falco F, Kvale K, Hernandez M I, Mihai F-C (2026). Policy Brief: Monitoring Plastic Pollution in the Context of the Global Plastics Treaty. Scientists’ Coalition for an Effective Plastics Treaty, [https://doi.org/10.5281/zenodo.19879983](https://doi.org/10.5281/zenodo.19879983).
