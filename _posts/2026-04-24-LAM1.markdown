@@ -4,6 +4,6 @@ title:  "IPCC Lead Author of 2027 IPCC Methodology Report on Carbon Dioxide Remo
 date:   2026-04-24 07:00:21 +0200
 categories: jekyll update
 ---
-ABOR attended the Lead Author Meeting for the latest IPCC Methology Report on CDR-CCUS in Rome, Italy. 
+ABOR attended the Lead Author Meeting for the latest IPCC Methology Report on CDR-CCUS in Rome, Italy. The Zero Order Draft is now in progress.
 
 <img hspace="10" align="left" width="300" src="https://karinkvale.github.io/DSC03902.jpg">

@@ -1,0 +1,9 @@
+---
+layout: post
+title:  "IPCC Lead Author of 2027 IPCC Methodology Report on Carbon Dioxide Removal Technologies, Carbon Capture, Utilization and Storage for National Greenhouse Gas Inventories Meeting in Mexico City, Mexico"
+date:   2026-08-16 07:00:21 +0200
+categories: jekyll update
+---
+ABOR attended the Lead Author Meeting for the latest IPCC Methology Report on CDR-CCUS in Mexico City. The First Order Draft is nearing completion and I have been promoted to Coordinating Lead Author for the chapter.
+
+<img hspace="10" align="left" width="300" src="https://karinkvale.github.io/MAG08305.jpg">
