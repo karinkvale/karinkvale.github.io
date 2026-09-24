@@ -6,4 +6,4 @@ categories: jekyll update
 ---
 ABOR attended the CLEAR-WATER kick-off meeting in Brussels. It was an excellent networking opportunity with new projects now in the pipeline.
 
-<img hspace="10" align="left" width="300" src="https://karinkvale.github.io/1790159062897.jpg">
+<img hspace="10" align="left" width="300" src="https://karinkvale.github.io/1790159062897.jpeg">
