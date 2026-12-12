@@ -1,0 +1,9 @@
+---
+layout: post
+title:  "SOLAS SSC Meeting, Lima Peru"
+date:   2026-11-30 07:00:21 +0200
+categories: jekyll update
+---
+SOLAS held its annual in-person SSC meeting in Lima. Updates were provided on the progress of our next OSC to be held in Christchurch.
+
+<img hspace="10" align="left" width="300" src="https://karinkvale.github.io/IMG_2238.JPG">
