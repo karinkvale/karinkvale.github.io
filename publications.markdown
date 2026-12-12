@@ -3,7 +3,12 @@ layout: page
 title: Publications
 permalink: /publications/
 ---
-Kvale K, Frenger I, Getzlaff J, Koeve W, Kriest I, Landolfi A, and Oschlies A (preprint). The open uncertainty window in ocean biogeochemical responses to fossil carbon emissions. EGUsphere. [https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3481/](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-3481/)
+Kvale K et SPASS Working Group Members and major international monitoring networks (22 authors) (2026). Monitoring Plastics in the High Seas for an Effective Global Treaty. Comment in npj Emerging Contaminants 2:56. [https://rdcu.be/Z3ugtScJg6Pa](https://rdcu.be/Z3ugtScJg6Pa).
+
+SPASS Working Group Members (2026). Microplastic Size Truly Matters: Report Every Particle. Comment in PNAS 123 (43) e2606174123. [https://doi.org/10.1073/pnas.2606174123](https://doi.org/10.1073/pnas.2606174123).
+
+
+Kvale K, Frenger I, Getzlaff J, Koeve W, Kriest I, Landolfi A, and Oschlies A (2026). The open uncertainty window in ocean biogeochemical responses to fossil carbon emissions. Biogeosciences. [https://doi.org/10.5194/bg-23-7679-2026](https://doi.org/10.5194/bg-23-7679-2026).
 
 Liu C, Hu X, Kvale K, Mu L (2026). Global plastics treaty must be built on a foundation of monitoring. Correspondence in Nature 654, 290. [https://doi.org/10.1038/d41586-026-01775-3](https://rdcu.be/fl0U6).
 
